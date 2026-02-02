@@ -1,128 +1,111 @@
-TechLearn – Question of the Day (QOTD) - Assignmnet
+TechLearn – Question of the Day (QOTD)
 
-An interactive Question of the Day (QOTD) web interface built to encourage daily problem-solving and consistent learning among tech students.
-This project was developed as part of an internship assignment and focuses on clean UI, scalable architecture, and real-world frontend practices.
+An interactive daily coding challenge platform designed to build consistent problem-solving habits among tech students.
 
-🌟 Overview
+Developed as part of a technical internship assignment, this project demonstrates production-ready frontend practices with a focus on clean architecture, responsive design, and user engagement.
 
-The QOTD interface presents a new technical question each day in a clean, distraction-free environment.
-It is designed to motivate learners to think, code, and engage regularly while providing a smooth and responsive user experience.
+📸 Preview
+┌─────────────────────────────────────┐
+│     TechLearn - Question of the Day │
+├─────────────────────────────────────┤
+│                                     │
+│   🎯 Today's Challenge              │
+│                                     │
+│   [Clean, focused question UI]     │
+│                                     │
+│   💡 Submit Answer  📊 Progress     │
+│                                     │
+└─────────────────────────────────────┘
 
-🔥 Key Highlights
+✨ Features
+Core Functionality
 
-🗓️ Daily Tech Question Experience
-Displays a focused question prompt to build daily learning habits.
+📅 Daily Questions – New technical challenges delivered every day
+🎨 Minimal UI – Distraction-free interface focused on learning
+📱 Fully Responsive – Seamless experience across all devices
+⚡ Lightning Fast – Optimized builds with Vite
+♿ Accessible – WCAG compliant for inclusive learning
 
-🎯 Minimal & Intuitive UI
-Designed to keep users engaged without unnecessary clutter.
+Technical Excellence
 
-📱 Fully Responsive Design
-Optimized for desktops, tablets, and mobile devices.
+🧩 Component Architecture – Modular, reusable React components
+🔧 Type Safety – PropTypes validation for reliability
+📏 Code Quality – ESLint configuration for consistent standards
+🎯 Performance – Lazy loading and code splitting
+🔄 State Management – Efficient React hooks implementation
 
-🧩 Reusable Component Architecture
-Built with modular React components for scalability and maintainability.
 
-⚡ High Performance
-Powered by Vite for fast development and optimized production builds.
+🛠️ Tech Stack
+TechnologyPurposeVersionReactUI Library18.xViteBuild Tool5.xJavaScriptLanguageES6+CSS3StylingModern CSSESLintCode QualityLatest
 
-🧑‍💻 Tech Stack
-Technology	Role
-React 18	Component-based UI development
-Vite	Fast build tool and dev server
-JavaScript (ES6+)	Modern language features
-CSS	Component-level and global styling
-ESLint	Code quality and linting
-🗂️ Folder Structure
+📁 Project Structure
 techlearn-qotd/
-├── public/                 # Static files
+├── public/                    # Static assets
+│   └── vite.svg
 ├── src/
-│   ├── components/         # Reusable UI components
-│   ├── App.jsx             # Main application component
-│   ├── main.jsx            # Entry point
-│   ├── index.css           # Global styles
-│   └── lib/                # Utility functions
-├── index.html              # Base HTML template
-├── package.json            # Project dependencies
-├── vite.config.js          # Vite configuration
-└── eslint.config.js        # Linting rules
-
-
+│   ├── components/           # React components
+│   │   ├── QuestionCard.jsx
+│   │   ├── Header.jsx
+│   │   └── Footer.jsx
+│   ├── lib/                  # Utility functions
+│   │   └── helpers.js
+│   ├── App.jsx               # Root component
+│   ├── main.jsx              # Application entry
+│   └── index.css             # Global styles
+├── index.html                # HTML template
+├── package.json              # Dependencies
+├── vite.config.js            # Vite configuration
+├── eslint.config.js          # Linting rules
+└── README.md                 # Documentation
 Architecture Principles
+✅ Separation of Concerns – Clear component boundaries
+✅ DRY Code – Reusable utilities and components
+✅ Scalability – Easy to extend and maintain
+✅ Readability – Self-documenting code patterns
 
-Clear separation of concerns
+🚀 Getting Started
+Prerequisites
 
-Easy-to-extend component structure
+Node.js v16.0+
+npm v7.0+ or yarn v1.22+
 
-Readable and maintainable codebase
-
-⚙️ Setup & Usage
-Requirements
-
-Node.js v16+
-
-npm (or yarn)
-
-Steps to Run Locally
+Installation
 
 Clone the repository
 
-git clone <repository-url>
-cd techlearn-qotd
-
+bash   git clone https://github.com/yourusername/techlearn-qotd.git
+   cd techlearn-qotd
 
 Install dependencies
 
-npm install
-
+bash   npm install
 
 Start development server
 
-npm run dev
-
-
-App runs at: http://localhost:5173
+bash   npm run dev
+Access at: http://localhost:5173
 
 Build for production
 
-npm run build
-
+bash   npm run build
 
 Preview production build
 
-npm run preview
+bash   npm run preview
 
-📜 Scripts
-Script	Purpose
-npm run dev	Start development server
-npm run build	Generate production build
-npm run preview	Preview build locally
-npm run lint	Run ESLint checks
-🚀 Deployment Options
+📜 Available Scripts
+CommandDescriptionnpm run devStart development server with hot reloadnpm run buildCreate optimized production buildnpm run previewPreview production build locallynpm run lintRun ESLint code quality checksnpm run lint:fixAuto-fix linting issues
 
-This project can be easily deployed on:
-
-Vercel (recommended for React + Vite)
-
+🌐 Deployment
+Recommended Platforms
+Vercel (Recommended)
+bashnpm i -g vercel
+vercel
 Netlify
-
+bashnpm run build
+# Drag & drop 'dist' folder to Netlify
 GitHub Pages
-
-AWS S3 + CloudFront
-
-🔮 Planned Improvements
-
-Category-based questions (DSA, Web, Core CS)
-
-Answer submission and evaluation
-
-Progress tracking and streaks
-
-Dark mode UI
-
-Animations and micro-interactions
-
-Backend/API integration for dynamic QOTD
-
-Clean UI/UX thinking
-
-Production-ready project structure
+bashnpm run build
+# Configure base path in vite.config.js
+# Deploy 'dist' folder
+Other Options: AWS Amplify, Render, Railway, Cloudflare Pages
