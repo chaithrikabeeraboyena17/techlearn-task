@@ -4,20 +4,7 @@ An interactive daily coding challenge platform designed to build consistent prob
 
 Developed as part of a technical internship assignment, this project demonstrates production-ready frontend practices with a focus on clean architecture, responsive design, and user engagement.
 
-📸 Preview
-```
-┌─────────────────────────────────────┐
-│     TechLearn - Question of the Day │
-├─────────────────────────────────────┤
-│                                     │
-│   🎯 Today's Challenge              │
-│                                     │
-│   [Clean, focused question UI]     │
-│                                     │
-│   💡 Submit Answer  📊 Progress     │
-│                                     │
-└─────────────────────────────────────┘
-```
+
 
 ✨ Features
 
@@ -157,12 +144,4 @@ npm run build
 
 Other Options: AWS Amplify, Render, Railway, Cloudflare Pages
 
----
 
-## Contributing
-
-Contributions are welcome! Please open issues and submit pull requests for features or fixes.
-
-## License
-
-MIT © Your Name
